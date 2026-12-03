@@ -4,4 +4,4 @@ supplementary-documents/** -text
 sample-policies/** -text
 
 # Keep served vector artwork identical in the release build on every checkout.
-*.svg text eol=lf
+*.svg -text
