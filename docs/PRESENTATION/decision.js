@@ -1,8 +1,12 @@
 (() => {
   'use strict';
 
-  const slide = document.getElementById('decision');
-  const mount = slide.querySelector('.decision-model');
+  const decision = document.getElementById('decision');
+  const cover = document.getElementById('cover');
+  const map = document.getElementById('capabilities');
+  const decisionMount = decision.querySelector('.decision-model');
+  const mapMount = map.querySelector('.map-model');
+  let mount = null;
   const print = window.matchMedia('print');
   let renderer, scene, camera, model;
   let loadingStarted = false;
@@ -12,8 +16,11 @@
   let lastDraw = 0;
   let elapsed = 0;
 
-  function onScreen() {
-    return !slide.hidden && !document.hidden && !print.matches && !suspended;
+  function visibleMount() {
+    if (document.hidden || print.matches || suspended) return null;
+    if (!decision.hidden) return decisionMount;
+    if (!cover.hidden && !map.hidden) return mapMount;
+    return null;
   }
 
   function loadScript(src) {
@@ -50,7 +57,7 @@
   }
 
   function resize() {
-    if (!renderer || !onScreen() || contextLost) return;
+    if (!renderer || !mount || mount !== visibleMount() || contextLost) return;
     const {width, height} = mount.getBoundingClientRect();
     if (!width || !height) return;
     const halfHeight = 1.8;
@@ -65,7 +72,12 @@
   }
 
   function update() {
-    if (!onScreen() || contextLost) {
+    const target = visibleMount();
+    if (mount !== target) {
+      mount?.classList.remove('has-model');
+      mount = target;
+    }
+    if (!mount || contextLost) {
       stop();
       return;
     }
@@ -74,8 +86,11 @@
       startScene();
     }
     if (!renderer) return;
+    // Both diagrams use the same paper, renderer and WebGL context.
+    if (renderer.domElement.parentElement !== mount) mount.append(renderer.domElement);
     resize();
-    if (slide.classList.contains('motion-paused')) stop();
+    mount.classList.add('has-model');
+    if (mount.closest('.slide').classList.contains('motion-paused')) stop();
     else if (!frame) frame = requestAnimationFrame(animate);
   }
 
@@ -90,7 +105,7 @@
       renderer.domElement.remove();
       renderer = null;
     }
-    mount.classList.remove('has-model');
+    mount?.classList.remove('has-model');
   }
 
   async function startScene() {
@@ -120,27 +135,27 @@
       canvas.addEventListener('webglcontextlost', event => {
         event.preventDefault();
         contextLost = true;
-        mount.classList.remove('has-model');
+        mount?.classList.remove('has-model');
         stop();
       });
       canvas.addEventListener('webglcontextrestored', () => {
         contextLost = false;
         update();
-        mount.classList.add('has-model');
       });
-      mount.append(canvas);
       update();
-      mount.classList.add('has-model');
     } catch {
-      // The paper and three routes remain visible when WebGL or a local asset is unavailable.
+      // Both diagrams have a CSS paper fallback for unavailable WebGL or local assets.
       disposeScene();
     }
   }
 
   const visibility = new MutationObserver(update);
-  visibility.observe(slide, {attributes: true, attributeFilter: ['class', 'hidden']});
+  for (const view of [cover, map, decision]) {
+    visibility.observe(view, {attributes: true, attributeFilter: ['class', 'hidden']});
+  }
   const bounds = new ResizeObserver(resize);
-  bounds.observe(mount);
+  bounds.observe(decisionMount);
+  bounds.observe(mapMount);
   document.addEventListener('visibilitychange', update);
   print.addEventListener('change', update);
   window.addEventListener('pagehide', event => {

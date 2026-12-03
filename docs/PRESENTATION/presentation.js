@@ -148,6 +148,10 @@
         const row = document.getElementById(button.getAttribute('aria-controls'));
         row.classList.toggle('is-selected', selected);
       }
+      if (!cover.classList.contains('motion-paused')) {
+        const signal = part.closest('.cap-wheel').querySelector('.cap-signal');
+        for (const pulse of signal.getAnimations({subtree: true})) pulse.currentTime = 0;
+      }
     });
   }
 
