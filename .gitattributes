@@ -1,0 +1,4 @@
+# Upload recognition depends on the original bytes, including text line endings.
+sample-cases/** -text
+supplementary-documents/** -text
+sample-policies/** -text

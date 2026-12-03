@@ -1,0 +1,183 @@
+[
+  {
+    "fixtureId": "01-independent-inspection",
+    "caseRef": "LC-2026-0001",
+    "caseFolder": "01-perfect-case",
+    "type": "independent-inspection",
+    "title": "Independent Inspection Certificate",
+    "party": "Inspection agency",
+    "issuer": "Keelmark Technical Inspection GmbH",
+    "reference": "KTI-HH-2026-118",
+    "filename": "Independent_Inspection_Certificate.pdf",
+    "mime": "application/pdf",
+    "issueDate": "02 December 2026",
+    "supplementary": true,
+    "rows": [
+      {
+        "key": "reference",
+        "label": "Certificate reference",
+        "raw": "KTI-HH-2026-118",
+        "value": "KTI-HH-2026-118",
+        "dataType": "text",
+        "mockValue": "KTI-HH-2026-118",
+        "confidence": 98,
+        "location": {
+          "page": 1,
+          "box": [
+            0.38973256282757696,
+            0.3253275368516077,
+            0.1525349415401156,
+            0.017817054484552616
+          ]
+        }
+      },
+      {
+        "key": "lcRef",
+        "label": "Documentary credit reference",
+        "raw": "LC-2026-0001",
+        "value": "LC-2026-0001",
+        "dataType": "text",
+        "mockValue": "LC-2026-0001",
+        "confidence": 98,
+        "location": {
+          "page": 1,
+          "box": [
+            0.38973256282757696,
+            0.3692762712468375,
+            0.12483537158984008,
+            0.017817054484552616
+          ]
+        }
+      },
+      {
+        "key": "poRef",
+        "label": "Purchase order reference",
+        "raw": "PO-26-0118",
+        "value": "PO-26-0118",
+        "dataType": "text",
+        "mockValue": "PO-26-0118",
+        "confidence": 98,
+        "location": {
+          "page": 1,
+          "box": [
+            0.38973256282757696,
+            0.41322500564206727,
+            0.10737300094073376,
+            0.017817054484552616
+          ]
+        }
+      },
+      {
+        "key": "applicant",
+        "label": "Buyer",
+        "raw": "Alderbrook Industrial Supplies Ltd",
+        "value": "Alderbrook Industrial Supplies Ltd",
+        "dataType": "text",
+        "mockValue": "Alderbrook Industrial Supplies Ltd",
+        "confidence": 98,
+        "location": {
+          "page": 1,
+          "box": [
+            0.38973256282757696,
+            0.45717374003729705,
+            0.283271737669668,
+            0.017817054484552616
+          ]
+        }
+      },
+      {
+        "key": "beneficiary",
+        "label": "Seller",
+        "raw": "Nordwerk Maschinenbau GmbH",
+        "value": "Nordwerk Maschinenbau GmbH",
+        "dataType": "text",
+        "mockValue": "Nordwerk Maschinenbau GmbH",
+        "confidence": 98,
+        "location": {
+          "page": 1,
+          "box": [
+            0.38973256282757696,
+            0.5011224744325268,
+            0.2696898938314743,
+            0.017817054484552616
+          ]
+        }
+      },
+      {
+        "key": "goods",
+        "label": "Inspected goods",
+        "raw": "Industrial Hydraulic Pump Assemblies",
+        "value": "Industrial Hydraulic Pump Assemblies",
+        "dataType": "text",
+        "mockValue": "Industrial Hydraulic Pump Assemblies",
+        "confidence": 98,
+        "location": {
+          "page": 1,
+          "box": [
+            0.38973256282757696,
+            0.5450712088277566,
+            0.3165518747480177,
+            0.017817054484552616
+          ]
+        }
+      },
+      {
+        "key": "quantity",
+        "label": "Quantity inspected (units)",
+        "raw": "500",
+        "value": "500",
+        "dataType": "number",
+        "mockValue": "500",
+        "confidence": 98,
+        "location": {
+          "page": 1,
+          "box": [
+            0.38973256282757696,
+            0.5890199432229863,
+            0.037541997043408146,
+            0.017817054484552616
+          ]
+        }
+      },
+      {
+        "key": "inspectionDate",
+        "label": "Inspection date",
+        "raw": "2026-12-02",
+        "value": "02 December 2026",
+        "dataType": "date",
+        "mockValue": "2026-12-02",
+        "confidence": 98,
+        "location": {
+          "page": 1,
+          "box": [
+            0.38973256282757696,
+            0.6329686776182162,
+            0.1638623840881602,
+            0.017817054484552616
+          ]
+        }
+      },
+      {
+        "key": "result",
+        "label": "Inspection result",
+        "raw": "Goods and count conform to the purchase order.",
+        "value": "Goods and count conform to the purchase order.",
+        "dataType": "text",
+        "mockValue": "Goods and count conform to the purchase order.",
+        "confidence": 98,
+        "location": {
+          "page": 1,
+          "box": [
+            0.38973256282757696,
+            0.6769174120134459,
+            0.4042333019755409,
+            0.017817054484552616
+          ]
+        }
+      }
+    ],
+    "path": "supplementary-documents/01-perfect-case/seller/Independent_Inspection_Certificate.pdf",
+    "size": 2294,
+    "sha256": "2bba21f19e16d236eea52e0193980a1e47b1832d5cb5274ca84043906407a39a"
+  }
+]

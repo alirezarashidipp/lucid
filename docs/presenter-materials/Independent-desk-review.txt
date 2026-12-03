@@ -1,0 +1,14 @@
+SAMPLE — SYNTHETIC DOCUMENT
+Harrowmere Trade Bank plc | Documentary examination record
+Reference: HM-01-REVIEW-1
+Credit: LC-2026-0001
+Presentation received: 07 December 2026
+Applicant: Alderbrook Industrial Supplies Ltd
+Beneficiary: Nordwerk Maschinenbau GmbH
+
+Desk record for the presenter
+The package was presented on 07 December 2026. Bill of lading shipment date: 03 December 2026.
+The credit and invoice both state USD 248,500.00 for 500 industrial hydraulic pump assemblies.
+The examiner reconciled the parties, goods and quantity across the presentation.
+
+This synthetic desk record supports the manual checks for this demonstration.

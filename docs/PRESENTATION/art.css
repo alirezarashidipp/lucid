@@ -1,0 +1,31 @@
+.capgemini-mark {
+  display: block;
+  width: auto;
+  object-fit: contain;
+  flex: none;
+}
+
+.cover-inner .capgemini-mark {
+  height: clamp(90px, 15.5vh, 162px);
+  margin-bottom: clamp(14px, 2.4vh, 28px);
+}
+
+.cap-hub .capgemini-mark {
+  height: 44%;
+  margin-bottom: 7%;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .capgemini-mark {
+    animation: mark-float 6s ease-in-out infinite;
+  }
+
+  #cover.motion-paused .capgemini-mark {
+    animation-play-state: paused;
+  }
+
+  @keyframes mark-float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-4%); }
+  }
+}

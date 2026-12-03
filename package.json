@@ -1,0 +1,41 @@
+{
+  "name": "lucid",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --host 127.0.0.1",
+    "test": "node --test tests/*.test.js",
+    "generate:harbour": "node scripts/render-harbour.mjs",
+    "generate:samples": "node scripts/generate-sample-cases.mjs",
+    "generate:bank-policies": "node scripts/generate-bank-policies.mjs",
+    "test:browser": "npm run test:uploads:browser && npm run test:rubric:browser && npm run test:extraction:browser && npm run test:report:browser && npm run test:review:browser && npm run test:executive:browser && npm run test:policies:browser",
+    "test:executive:browser": "node tests/executive-browser.mjs",
+    "test:uploads:browser": "node tests/upload-browser.mjs",
+    "test:rubric:browser": "node tests/rubric-browser.mjs",
+    "test:extraction:browser": "node tests/extraction-browser.mjs",
+    "test:report:browser": "node tests/report-browser.mjs",
+    "test:review:browser": "node tests/review-browser.mjs",
+    "test:policies:browser": "node tests/bank-policies-browser.mjs"
+  },
+  "dependencies": {
+    "fflate": "0.8.3",
+    "lucide-react": "0.468.0",
+    "pdf-lib": "1.17.1",
+    "pdfjs-dist": "5.6.205",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@fontsource/caveat": "5.3.0",
+    "playwright": "1.65.1",
+    "three": "0.186.0",
+    "typescript": "5.9.3",
+    "vite": "7.3.8"
+  }
+}

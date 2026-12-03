@@ -1,0 +1,50 @@
+[
+  {
+    "sha256": "a440ef5ed9a82d212d01a2e835c02c21b5a1e7e754971c9cd3392e29cba12795",
+    "path": "sample-policies/Industrial_Equipment_Policy.pdf",
+    "policy": {
+      "id": "HTB-IND-04",
+      "name": "Industrial Equipment Policy",
+      "version": "1.0",
+      "applicability": "Applies when the operative credit covers Industrial Hydraulic Pump Assemblies.",
+      "instruction": "Require an Independent Inspection Certificate issued by an inspector independent of the buyer and seller.",
+      "expectedEvidence": "Independent Inspection Certificate",
+      "sourceReference": "HTB-IND-04 § 4.1",
+      "effect": "document",
+      "documentType": "independent-inspection",
+      "goodsMatch": "Industrial Hydraulic Pump Assemblies"
+    }
+  },
+  {
+    "sha256": "a09d617146c73ff578e997f759f23c64c1fa973a01d8d59304ab3fd6e0bdc8e3",
+    "path": "sample-policies/Medical_Equipment_Policy.docx",
+    "policy": {
+      "id": "HTB-MED-02",
+      "name": "Medical Equipment Policy",
+      "version": "1.0",
+      "applicability": "Applies when the operative credit covers Medical Optical Calibration Kits.",
+      "instruction": "The examiner must review the Quality Certificate and record whether its batch identifier and conformance statement cover the goods named in the credit.",
+      "expectedEvidence": "Quality Certificate and a recorded examiner review of its batch identifier and conformance statement.",
+      "sourceReference": "HTB-MED-02 § 2.3",
+      "effect": "human-review",
+      "documentType": "quality",
+      "goodsMatch": "Medical Optical Calibration Kits"
+    }
+  },
+  {
+    "sha256": "91ae67d84be66ba48acb79ed367c66b40d4591089740a901a8257564ecdd5d89",
+    "path": "sample-policies/Agricultural_Trade_Policy.txt",
+    "policy": {
+      "id": "HTB-AGR-03",
+      "name": "Agricultural Trade Policy",
+      "version": "1.0",
+      "applicability": "Applies when the operative credit covers Milling Wheat.",
+      "instruction": "For context, the examiner may refer to the country shown on an available Certificate of Origin. This guidance creates no additional documentary requirement.",
+      "expectedEvidence": "Country of origin on a Certificate of Origin, if supplied.",
+      "sourceReference": "HTB-AGR-03 § 3.2",
+      "effect": "guidance",
+      "documentType": "origin",
+      "goodsMatch": "Milling Wheat"
+    }
+  }
+]

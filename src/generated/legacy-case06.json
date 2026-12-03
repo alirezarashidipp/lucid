@@ -1,0 +1,1371 @@
+[
+  {
+    "type": "lc",
+    "title": "Issued Letter of Credit",
+    "party": "Issuing bank",
+    "rows": [
+      {
+        "key": "reference",
+        "label": "Credit reference",
+        "raw": "LC-2026-0006",
+        "dataType": "text",
+        "extract": true,
+        "mandatory": true,
+        "value": "LC-2026-0006",
+        "mockValue": "LC-2026-0006",
+        "confidence": 98,
+        "uncertain": false,
+        "location": {
+          "page": 1,
+          "box": [
+            0.06,
+            0.355696,
+            0.109316,
+            0.013636
+          ]
+        }
+      },
+      {
+        "key": "applicant",
+        "label": "Applicant",
+        "raw": "Redcliffe Motion Controls Ltd",
+        "dataType": "text",
+        "extract": true,
+        "mandatory": true,
+        "value": "Redcliffe Motion Controls Ltd",
+        "mockValue": "Redcliffe Motion Controls Ltd",
+        "confidence": 98,
+        "uncertain": false,
+        "location": {
+          "page": 1,
+          "box": [
+            0.07875,
+            0.193153,
+            0.243594,
+            0.015455
+          ]
+        }
+      },
+      {
+        "key": "beneficiary",
+        "label": "Beneficiary",
+        "raw": "Baltmark Mechatronik GmbH",
+        "dataType": "text",
+        "extract": true,
+        "mandatory": true,
+        "value": "Baltmark Mechatronik GmbH",
+        "mockValue": "Baltmark Mechatronik GmbH",
+        "confidence": 98,
+        "uncertain": false,
+        "location": {
+          "page": 1,
+          "box": [
+            0.5125,
+            0.193153,
+            0.241895,
+            0.015455
+          ]
+        }
+      },
+      {
+        "key": "amount",
+        "label": "Credit amount",
+        "raw": "241000",
+        "dataType": "money",
+        "extract": true,
+        "mandatory": true,
+        "value": "USD 241,000.00",
+        "mockValue": "241000",
+        "confidence": 98,
+        "uncertain": false,
+        "location": {
+          "page": 1,
+          "box": [
+            0.08125,
+            0.27625,
+            0.19748,
+            0.021818
+          ]
+        }
+      },
+      {
+        "key": "currency",
+        "label": "Currency",
+        "raw": "USD",
+        "dataType": "text",
+        "extract": true,
+        "mandatory": true,
+        "value": "USD",
+        "mockValue": "USD",
+        "confidence": 98,
+        "uncertain": false,
+        "location": {
+          "page": 1,
+          "box": [
+            0.283438,
+            0.355696,
+            0.031641,
+            0.013636
+          ]
+        }
+      },
+      {
+        "key": "goods",
+        "label": "Goods description",
+        "raw": "Servo Positioning Drive Assemblies",
+        "dataType": "text",
+        "extract": true,
+        "mandatory": true,
+        "value": "Servo Positioning Drive Assemblies",
+        "mockValue": "Servo Positioning Drive Assemblies",
+        "confidence": 98,
+        "uncertain": false,
+        "location": {
+          "page": 1,
+          "box": [
+            0.06,
+            0.483409,
+            0.168027,
+            0.028026
+          ]
+        }
+      },
+      {
+        "key": "quantity",
+        "label": "Quantity (units)",
+        "raw": "500",
+        "dataType": "number",
+        "extract": true,
+        "mandatory": true,
+        "value": "500",
+        "mockValue": "500",
+        "confidence": 98,
+        "uncertain": false,
+        "location": {
+          "page": 1,
+          "box": [
+            0.283438,
+            0.483409,
+            0.028672,
+            0.013636
+          ]
+        }
+      },
+      {
+        "key": "unitPrice",
+        "label": "Unit price",
+        "raw": "482",
+        "dataType": "money",
+        "extract": true,
+        "mandatory": true,
+        "value": "USD 482.00",
+        "mockValue": "482",
+        "confidence": 98,
+        "uncertain": false,
+        "location": {
+          "page": 1,
+          "box": [
+            0.506875,
+            0.483409,
+            0.088047,
+            0.013636
+          ]
+        }
+      },
+      {
+        "key": "latestShipment",
+        "label": "Latest shipment date",
+        "raw": "2026-12-05",
+        "dataType": "date",
+        "extract": true,
+        "mandatory": true,
+        "value": "05 December 2026",
+        "mockValue": "2026-12-05",
+        "confidence": 98,
+        "uncertain": false,
+        "location": {
+          "page": 1,
+          "box": [
+            0.511875,
+            0.27625,
+            0.233437,
+            0.021818
+          ]
+        }
+      },
+      {
+        "key": "expiry",
+        "label": "Expiry date",
+        "raw": "2027-01-15",
+        "dataType": "date",
+        "extract": true,
+        "mandatory": true,
+        "value": "15 January 2027",
+        "mockValue": "2027-01-15",
+        "confidence": 98,
+        "uncertain": false,
+        "location": {
+          "page": 1,
+          "box": [
+            0.506875,
+            0.355696,
+            0.118945,
+            0.013636
+          ]
+        }
+      },
+      {
+        "key": "insurancePercent",
+        "label": "Minimum coverage of invoice value",
+        "raw": "110",
+        "dataType": "percentage",
+        "extract": true,
+        "mandatory": true,
+        "value": "110%",
+        "mockValue": "110",
+        "confidence": 98,
+        "uncertain": false,
+        "location": {
+          "page": 1,
+          "box": [
+            0.506875,
+            0.403722,
+            0.037305,
+            0.013636
+          ]
+        }
+      },
+      {
+        "key": "presentationDays",
+        "label": "Presentation period (calendar days after shipment)",
+        "raw": "21",
+        "dataType": "number",
+        "extract": true,
+        "mandatory": true,
+        "value": "21",
+        "mockValue": "21",
+        "confidence": 98,
+        "uncertain": false,
+        "location": {
+          "page": 1,
+          "box": [
+            0.730313,
+            0.366605,
+            0.015586,
+            0.013636
+          ]
+        }
+      },
+      {
+        "key": "requirements",
+        "label": "Documents required",
+        "raw": "Present the documents classified as mandatory in the schedule below and those whose stated condition is met. No excess amount or shipment-date extension is permitted.",
+        "dataType": "text",
+        "extract": false,
+        "mandatory": true,
+        "value": "Present the documents classified as mandatory in the schedule below and those whose stated condition is met. No excess amount or shipment-date extension is permitted.",
+        "mockValue": "Present the documents classified as mandatory in the schedule below and those whose stated condition is met. No excess amount or shipment-date extension is permitted.",
+        "confidence": 98,
+        "uncertain": false,
+        "location": {
+          "page": 1,
+          "box": [
+            0.06,
+            0.600213,
+            0.826328,
+            0.028352
+          ]
+        }
+      },
+      {
+        "key": "portLoading",
+        "label": "Port of loading",
+        "raw": "Kiel, Germany",
+        "dataType": "text",
+        "extract": false,
+        "mandatory": true,
+        "value": "Kiel, Germany",
+        "mockValue": "Kiel, Germany",
+        "confidence": 98,
+        "uncertain": false,
+        "location": {
+          "page": 1,
+          "box": [
+            0.06,
+            0.534915,
+            0.101094,
+            0.013636
+          ]
+        }
+      },
+      {
+        "key": "portDischarge",
+        "label": "Port of discharge",
+        "raw": "Immingham, United Kingdom",
+        "dataType": "text",
+        "extract": false,
+        "mandatory": true,
+        "value": "Immingham, United Kingdom",
+        "mockValue": "Immingham, United Kingdom",
+        "confidence": 98,
+        "uncertain": false,
+        "location": {
+          "page": 1,
+          "box": [
+            0.283438,
+            0.534915,
+            0.208379,
+            0.013636
+          ]
+        }
+      },
+      {
+        "key": "incoterms",
+        "label": "Delivery terms",
+        "raw": "CIF Immingham, Incoterms 2020",
+        "dataType": "text",
+        "extract": false,
+        "mandatory": true,
+        "value": "CIF Immingham, Incoterms 2020",
+        "mockValue": "CIF Immingham, Incoterms 2020",
+        "confidence": 98,
+        "uncertain": false,
+        "location": {
+          "page": 1,
+          "box": [
+            0.730313,
+            0.483409,
+            0.192949,
+            0.028026
+          ]
+        }
+      },
+      {
+        "key": "partialShipments",
+        "label": "Partial shipments",
+        "raw": "Not allowed",
+        "dataType": "text",
+        "extract": false,
+        "mandatory": true,
+        "value": "Not allowed",
+        "mockValue": "Not allowed",
+        "confidence": 98,
+        "uncertain": false,
+        "location": {
+          "page": 1,
+          "box": [
+            0.506875,
+            0.534915,
+            0.085098,
+            0.013636
+          ]
+        }
+      },
+      {
+        "key": "transshipment",
+        "label": "Transshipment",
+        "raw": "Allowed",
+        "dataType": "text",
+        "extract": false,
+        "mandatory": true,
+        "value": "Allowed",
+        "mockValue": "Allowed",
+        "confidence": 98,
+        "uncertain": false,
+        "location": {
+          "page": 1,
+          "box": [
+            0.730313,
+            0.534915,
+            0.057734,
+            0.013636
+          ]
+        }
+      },
+      {
+        "key": "availability",
+        "label": "Availability",
+        "raw": "By Sight Payment",
+        "dataType": "text",
+        "extract": false,
+        "mandatory": true,
+        "value": "By Sight Payment",
+        "mockValue": "By Sight Payment",
+        "confidence": 98,
+        "uncertain": false,
+        "location": {
+          "page": 1,
+          "box": [
+            0.06,
+            0.403722,
+            0.12668,
+            0.013636
+          ]
+        }
+      },
+      {
+        "key": "type",
+        "label": "Instrument",
+        "raw": "Irrevocable Documentary Credit",
+        "dataType": "text",
+        "extract": false,
+        "mandatory": true,
+        "value": "Irrevocable Documentary Credit",
+        "mockValue": "Irrevocable Documentary Credit",
+        "confidence": 98,
+        "uncertain": false,
+        "location": {
+          "page": 1,
+          "box": [
+            0.283438,
+            0.403722,
+            0.182812,
+            0.028026
+          ]
+        }
+      },
+      {
+        "key": "advisingBank",
+        "label": "Advising bank",
+        "raw": "Westhaven Commercial Bank SA",
+        "dataType": "text",
+        "extract": false,
+        "mandatory": true,
+        "value": "Westhaven Commercial Bank SA",
+        "mockValue": "Westhaven Commercial Bank SA",
+        "confidence": 98,
+        "uncertain": false,
+        "location": {
+          "page": 1,
+          "box": [
+            0.730313,
+            0.403722,
+            0.170566,
+            0.028026
+          ]
+        }
+      },
+      {
+        "key": "req-invoice",
+        "label": "D01 · Commercial Invoice",
+        "raw": "Mandatory. Baltmark Mechatronik GmbH to state the buyer, seller, goods, quantity, unit price, total and currency on a signed invoice.",
+        "value": "Mandatory. Baltmark Mechatronik GmbH to state the buyer, seller, goods, quantity, unit price, total and currency on a signed invoice.",
+        "dataType": "text",
+        "extract": false,
+        "mandatory": false,
+        "mockValue": "Mandatory. Baltmark Mechatronik GmbH to state the buyer, seller, goods, quantity, unit price, total and currency on a signed invoice.",
+        "confidence": 98,
+        "uncertain": false,
+        "location": {
+          "page": 1,
+          "box": [
+            0.26875,
+            0.638736,
+            0.670352,
+            0.028352
+          ]
+        }
+      },
+      {
+        "key": "req-bl",
+        "label": "D02 · Bill of Lading",
+        "raw": "Mandatory. Meridian Quay Carriers SA to state the on-board date and both ports and include clean on-board notation.",
+        "value": "Mandatory. Meridian Quay Carriers SA to state the on-board date and both ports and include clean on-board notation.",
+        "dataType": "text",
+        "extract": false,
+        "mandatory": false,
+        "mockValue": "Mandatory. Meridian Quay Carriers SA to state the on-board date and both ports and include clean on-board notation.",
+        "confidence": 98,
+        "uncertain": false,
+        "location": {
+          "page": 1,
+          "box": [
+            0.26875,
+            0.678168,
+            0.665469,
+            0.028352
+          ]
+        }
+      },
+      {
+        "key": "req-packing",
+        "label": "D03 · Packing List",
+        "raw": "Mandatory. Baltmark Mechatronik GmbH to identify goods and packed quantity.",
+        "value": "Mandatory. Baltmark Mechatronik GmbH to identify goods and packed quantity.",
+        "dataType": "text",
+        "extract": false,
+        "mandatory": false,
+        "mockValue": "Mandatory. Baltmark Mechatronik GmbH to identify goods and packed quantity.",
+        "confidence": 98,
+        "uncertain": false,
+        "location": {
+          "page": 1,
+          "box": [
+            0.26875,
+            0.717599,
+            0.57373,
+            0.013636
+          ]
+        }
+      },
+      {
+        "key": "req-insurance",
+        "label": "D04 · Insurance Certificate",
+        "raw": "Mandatory. Pelican Maritime Assurance Ltd to state the insured amount and currency and certify cover of at least 110% of the invoice value. Present one original and one copy.",
+        "value": "Mandatory. Pelican Maritime Assurance Ltd to state the insured amount and currency and certify cover of at least 110% of the invoice value. Present one original and one copy.",
+        "dataType": "text",
+        "extract": false,
+        "mandatory": false,
+        "mockValue": "Mandatory. Pelican Maritime Assurance Ltd to state the insured amount and currency and certify cover of at least 110% of the invoice value. Present one original and one copy.",
+        "confidence": 98,
+        "uncertain": false,
+        "location": {
+          "page": 1,
+          "box": [
+            0.26875,
+            0.743963,
+            0.644277,
+            0.028352
+          ]
+        }
+      },
+      {
+        "key": "req-origin",
+        "label": "D05 · Certificate of Origin",
+        "raw": "Mandatory. Western Maritime Export Registry to state the country of origin and identify the goods.",
+        "value": "Mandatory. Western Maritime Export Registry to state the country of origin and identify the goods.",
+        "dataType": "text",
+        "extract": false,
+        "mandatory": false,
+        "mockValue": "Mandatory. Western Maritime Export Registry to state the country of origin and identify the goods.",
+        "confidence": 98,
+        "uncertain": false,
+        "location": {
+          "page": 1,
+          "box": [
+            0.26875,
+            0.783395,
+            0.653457,
+            0.028352
+          ]
+        }
+      }
+    ],
+    "fixtureId": "06-lc",
+    "caseRef": "LC-2026-0006",
+    "caseFolder": "06-complex-ai-error",
+    "filename": "Issued_LC.pdf",
+    "issuer": "Harrowmere Trade Bank plc",
+    "issuerAddress": "12 Exchange Court, London, United Kingdom",
+    "transportMode": "sea",
+    "requiredTypes": [
+      "invoice",
+      "bl",
+      "packing",
+      "insurance",
+      "origin"
+    ],
+    "requirementSpecs": [
+      {
+        "type": "invoice",
+        "anchor": "req-invoice",
+        "clause": "D01",
+        "name": "Commercial Invoice",
+        "issuer": "Baltmark Mechatronik GmbH",
+        "classification": "Mandatory",
+        "applicability": "Applicable",
+        "condition": "",
+        "expectedFields": [
+          "applicant",
+          "beneficiary",
+          "goods",
+          "quantity",
+          "unitPrice",
+          "amount",
+          "currency",
+          "signed"
+        ],
+        "originals": null,
+        "copies": null,
+        "text": "Mandatory. Baltmark Mechatronik GmbH to state the buyer, seller, goods, quantity, unit price, total and currency on a signed invoice."
+      },
+      {
+        "type": "bl",
+        "anchor": "req-bl",
+        "clause": "D02",
+        "name": "Bill of Lading",
+        "issuer": "Meridian Quay Carriers SA",
+        "classification": "Mandatory",
+        "applicability": "Applicable",
+        "condition": "",
+        "expectedFields": [
+          "shipmentDate",
+          "portLoading",
+          "portDischarge",
+          "condition"
+        ],
+        "originals": null,
+        "copies": null,
+        "text": "Mandatory. Meridian Quay Carriers SA to state the on-board date and both ports and include clean on-board notation."
+      },
+      {
+        "type": "packing",
+        "anchor": "req-packing",
+        "clause": "D03",
+        "name": "Packing List",
+        "issuer": "Baltmark Mechatronik GmbH",
+        "classification": "Mandatory",
+        "applicability": "Applicable",
+        "condition": "",
+        "expectedFields": [
+          "goods",
+          "quantity"
+        ],
+        "originals": null,
+        "copies": null,
+        "text": "Mandatory. Baltmark Mechatronik GmbH to identify goods and packed quantity."
+      },
+      {
+        "type": "insurance",
+        "anchor": "req-insurance",
+        "clause": "D04",
+        "name": "Insurance Certificate",
+        "issuer": "Pelican Maritime Assurance Ltd",
+        "classification": "Mandatory",
+        "applicability": "Applicable",
+        "condition": "",
+        "expectedFields": [
+          "coverage",
+          "currency",
+          "originals",
+          "copies"
+        ],
+        "originals": 1,
+        "copies": 1,
+        "text": "Mandatory. Pelican Maritime Assurance Ltd to state the insured amount and currency and certify cover of at least 110% of the invoice value. Present one original and one copy."
+      },
+      {
+        "type": "origin",
+        "anchor": "req-origin",
+        "clause": "D05",
+        "name": "Certificate of Origin",
+        "issuer": "Western Maritime Export Registry",
+        "classification": "Mandatory",
+        "applicability": "Applicable",
+        "condition": "",
+        "expectedFields": [
+          "country",
+          "goods"
+        ],
+        "originals": null,
+        "copies": null,
+        "text": "Mandatory. Western Maritime Export Registry to state the country of origin and identify the goods."
+      }
+    ],
+    "reference": "LC-2026-0006",
+    "supplementary": false,
+    "path": "sample-cases/06-complex-ai-error/bank/Issued_LC.pdf",
+    "previewUrl": "/evidence-previews/06-lc-3cb56fbef7ac9612.jpg",
+    "previewWidth": 800,
+    "previewHeight": 1100,
+    "mime": "application/pdf",
+    "size": 194494,
+    "sha256": "f29be03602d90b35e117c1c9db96426cd974329c45fc9b41b838ee3d199b9ebf"
+  },
+  {
+    "type": "invoice",
+    "title": "Commercial Invoice",
+    "party": "Seller",
+    "rows": [
+      {
+        "key": "lcRef",
+        "label": "Documentary credit reference",
+        "raw": "LC-2026-0006",
+        "dataType": "text",
+        "extract": false,
+        "mandatory": true,
+        "value": "LC-2026-0006",
+        "mockValue": "LC-2026-0006",
+        "confidence": 98,
+        "uncertain": false,
+        "location": {
+          "page": 1,
+          "box": [
+            0.06,
+            0.314943,
+            0.127539,
+            0.015455
+          ]
+        }
+      },
+      {
+        "key": "applicant",
+        "label": "Applicant",
+        "raw": "Redcliffe Motion Controls Ltd",
+        "dataType": "text",
+        "extract": true,
+        "mandatory": true,
+        "value": "Redcliffe Motion Controls Ltd",
+        "mockValue": "Redcliffe Motion Controls Ltd",
+        "confidence": 98,
+        "uncertain": false,
+        "location": {
+          "page": 1,
+          "box": [
+            0.07875,
+            0.210028,
+            0.243594,
+            0.015455
+          ]
+        }
+      },
+      {
+        "key": "beneficiary",
+        "label": "Beneficiary",
+        "raw": "Baltmark Mechatronik GmbH",
+        "dataType": "text",
+        "extract": true,
+        "mandatory": true,
+        "value": "Baltmark Mechatronik GmbH",
+        "mockValue": "Baltmark Mechatronik GmbH",
+        "confidence": 98,
+        "uncertain": false,
+        "location": {
+          "page": 1,
+          "box": [
+            0.5125,
+            0.210028,
+            0.241895,
+            0.015455
+          ]
+        }
+      },
+      {
+        "key": "goods",
+        "label": "Goods description",
+        "raw": "Servo Positioning Drive Assemblies",
+        "dataType": "text",
+        "extract": true,
+        "mandatory": true,
+        "value": "Servo Positioning Drive Assemblies",
+        "mockValue": "Servo Positioning Drive Assemblies",
+        "confidence": 98,
+        "uncertain": false,
+        "location": {
+          "page": 1,
+          "box": [
+            0.075,
+            0.47125,
+            0.468555,
+            0.017273
+          ]
+        }
+      },
+      {
+        "key": "quantity",
+        "label": "Quantity (units)",
+        "raw": "500",
+        "dataType": "number",
+        "extract": true,
+        "mandatory": true,
+        "value": "500",
+        "mockValue": "500",
+        "confidence": 98,
+        "uncertain": false,
+        "location": {
+          "page": 1,
+          "box": [
+            0.558555,
+            0.47125,
+            0.126914,
+            0.017273
+          ]
+        }
+      },
+      {
+        "key": "unitPrice",
+        "label": "Unit price",
+        "raw": "482",
+        "dataType": "money",
+        "extract": true,
+        "mandatory": true,
+        "value": "USD 482.00",
+        "mockValue": "482",
+        "confidence": 98,
+        "uncertain": false,
+        "location": {
+          "page": 1,
+          "box": [
+            0.700469,
+            0.47125,
+            0.224512,
+            0.017273
+          ]
+        }
+      },
+      {
+        "key": "currency",
+        "label": "Currency",
+        "raw": "USD",
+        "dataType": "text",
+        "extract": true,
+        "mandatory": true,
+        "value": "USD",
+        "mockValue": "USD",
+        "confidence": 98,
+        "uncertain": false,
+        "location": {
+          "page": 1,
+          "box": [
+            0.08375,
+            0.537614,
+            0.052734,
+            0.021818
+          ]
+        }
+      },
+      {
+        "key": "amount",
+        "label": "Invoice amount",
+        "raw": "241000",
+        "dataType": "money",
+        "extract": true,
+        "mandatory": true,
+        "value": "USD 241,000.00",
+        "mockValue": "251000",
+        "confidence": 92,
+        "uncertain": false,
+        "location": {
+          "page": 1,
+          "box": [
+            0.511875,
+            0.537614,
+            0.19748,
+            0.021818
+          ]
+        }
+      },
+      {
+        "key": "incoterms",
+        "label": "Delivery terms",
+        "raw": "CIF Immingham, Incoterms 2020",
+        "dataType": "text",
+        "extract": false,
+        "mandatory": true,
+        "value": "CIF Immingham, Incoterms 2020",
+        "mockValue": "CIF Immingham, Incoterms 2020",
+        "confidence": 98,
+        "uncertain": false,
+        "location": {
+          "page": 1,
+          "box": [
+            0.511875,
+            0.357187,
+            0.274141,
+            0.015455
+          ]
+        }
+      },
+      {
+        "key": "contract",
+        "label": "Sales contract",
+        "raw": "SC-26-0612",
+        "dataType": "text",
+        "extract": false,
+        "mandatory": true,
+        "value": "SC-26-0612",
+        "mockValue": "SC-26-0612",
+        "confidence": 98,
+        "uncertain": false,
+        "location": {
+          "page": 1,
+          "box": [
+            0.06,
+            0.357187,
+            0.102578,
+            0.015455
+          ]
+        }
+      },
+      {
+        "key": "po",
+        "label": "Purchase order",
+        "raw": "PO-26-0618",
+        "dataType": "text",
+        "extract": false,
+        "mandatory": true,
+        "value": "PO-26-0618",
+        "mockValue": "PO-26-0618",
+        "confidence": 98,
+        "uncertain": false,
+        "location": {
+          "page": 1,
+          "box": [
+            0.511875,
+            0.314943,
+            0.10332,
+            0.015455
+          ]
+        }
+      },
+      {
+        "key": "signed",
+        "label": "Authorised signature",
+        "raw": "F. Olsen",
+        "dataType": "text",
+        "extract": true,
+        "mandatory": true,
+        "value": "F. Olsen",
+        "mockValue": "F. Olsen",
+        "confidence": 98,
+        "uncertain": false,
+        "location": {
+          "page": 1,
+          "box": [
+            0.06,
+            0.629787,
+            0.067793,
+            0.015455
+          ]
+        }
+      }
+    ],
+    "fixtureId": "06-invoice",
+    "caseRef": "LC-2026-0006",
+    "caseFolder": "06-complex-ai-error",
+    "filename": "Commercial_Invoice.pdf",
+    "issuer": "Baltmark Mechatronik GmbH",
+    "issuerAddress": "37 Am Handelshafen, Kiel, Germany",
+    "reference": "INV-26-0618",
+    "supplementary": false,
+    "path": "sample-cases/06-complex-ai-error/seller/Commercial_Invoice.pdf",
+    "previewUrl": "/evidence-previews/06-invoice-a2fcaf054296b15d.jpg",
+    "previewWidth": 800,
+    "previewHeight": 1100,
+    "mime": "application/pdf",
+    "size": 177328,
+    "sha256": "60996e5bf6f2364a2d5cdd017128de1d92e1d01d89610ecb458f1a07a73e24f6"
+  },
+  {
+    "type": "insurance",
+    "title": "Insurance Certificate",
+    "party": "Seller",
+    "rows": [
+      {
+        "key": "lcRef",
+        "label": "Documentary credit reference",
+        "raw": "LC-2026-0006",
+        "dataType": "text",
+        "extract": false,
+        "mandatory": true,
+        "value": "LC-2026-0006",
+        "mockValue": "LC-2026-0006",
+        "confidence": 98,
+        "uncertain": false,
+        "location": {
+          "page": 1,
+          "box": [
+            0.06,
+            0.302202,
+            0.127539,
+            0.015455
+          ]
+        }
+      },
+      {
+        "key": "coverage",
+        "label": "Insured amount",
+        "raw": "265100",
+        "dataType": "money",
+        "extract": true,
+        "mandatory": true,
+        "value": "USD 265,100.00",
+        "mockValue": "265100",
+        "confidence": 98,
+        "uncertain": false,
+        "location": {
+          "page": 1,
+          "box": [
+            0.08375,
+            0.210028,
+            0.194688,
+            0.021818
+          ]
+        }
+      },
+      {
+        "key": "currency",
+        "label": "Currency",
+        "raw": "USD",
+        "dataType": "text",
+        "extract": true,
+        "mandatory": true,
+        "value": "USD",
+        "mockValue": "USD",
+        "confidence": 98,
+        "uncertain": false,
+        "location": {
+          "page": 1,
+          "box": [
+            0.511875,
+            0.210028,
+            0.052734,
+            0.021818
+          ]
+        }
+      },
+      {
+        "key": "insured",
+        "label": "Assured party",
+        "raw": "Baltmark Mechatronik GmbH",
+        "dataType": "text",
+        "extract": false,
+        "mandatory": true,
+        "value": "Baltmark Mechatronik GmbH",
+        "mockValue": "Baltmark Mechatronik GmbH",
+        "confidence": 98,
+        "uncertain": false,
+        "location": {
+          "page": 1,
+          "box": [
+            0.06,
+            0.344446,
+            0.241895,
+            0.015455
+          ]
+        }
+      },
+      {
+        "key": "cover",
+        "label": "Transit cover",
+        "raw": "Warehouse to warehouse, Kiel, Germany to Immingham, United Kingdom",
+        "dataType": "text",
+        "extract": false,
+        "mandatory": true,
+        "value": "Warehouse to warehouse, Kiel, Germany to Immingham, United Kingdom",
+        "mockValue": "Warehouse to warehouse, Kiel, Germany to Immingham, United Kingdom",
+        "confidence": 98,
+        "uncertain": false,
+        "location": {
+          "page": 1,
+          "box": [
+            0.06,
+            0.425781,
+            0.610156,
+            0.015455
+          ]
+        }
+      },
+      {
+        "key": "policy",
+        "label": "Policy number",
+        "raw": "PMA-26-0682",
+        "dataType": "text",
+        "extract": false,
+        "mandatory": true,
+        "value": "PMA-26-0682",
+        "mockValue": "PMA-26-0682",
+        "confidence": 98,
+        "uncertain": false,
+        "location": {
+          "page": 1,
+          "box": [
+            0.511875,
+            0.302202,
+            0.121426,
+            0.015455
+          ]
+        }
+      },
+      {
+        "key": "inception",
+        "label": "Cover in force from",
+        "raw": "2026-12-01",
+        "dataType": "date",
+        "extract": false,
+        "mandatory": true,
+        "value": "01 December 2026",
+        "mockValue": "2026-12-01",
+        "confidence": 98,
+        "uncertain": false,
+        "location": {
+          "page": 1,
+          "box": [
+            0.511875,
+            0.344446,
+            0.159102,
+            0.015455
+          ]
+        }
+      },
+      {
+        "key": "originals",
+        "label": "Originals in the certified set",
+        "raw": "1",
+        "value": "1",
+        "dataType": "text",
+        "extract": true,
+        "mandatory": true,
+        "mockValue": "1",
+        "confidence": 98,
+        "uncertain": false,
+        "location": {
+          "page": 1,
+          "box": [
+            0.06,
+            0.550753,
+            0.007324,
+            0.015455
+          ]
+        }
+      },
+      {
+        "key": "copies",
+        "label": "Copies in the certified set",
+        "raw": "1",
+        "value": "1",
+        "dataType": "text",
+        "extract": true,
+        "mandatory": true,
+        "mockValue": "1",
+        "confidence": 98,
+        "uncertain": false,
+        "location": {
+          "page": 1,
+          "box": [
+            0.511875,
+            0.550753,
+            0.007324,
+            0.015455
+          ]
+        }
+      }
+    ],
+    "fixtureId": "06-insurance",
+    "caseRef": "LC-2026-0006",
+    "caseFolder": "06-complex-ai-error",
+    "filename": "Insurance_Certificate.pdf",
+    "issuer": "Pelican Maritime Assurance Ltd",
+    "issuerAddress": "44 Basin Terrace, London, United Kingdom",
+    "reference": "IC-26-0618",
+    "supplementary": true,
+    "path": "supplementary-documents/06-complex-ai-error/seller/Insurance_Certificate.pdf",
+    "previewUrl": "/evidence-previews/06-insurance-c895b29d5c346f1c.jpg",
+    "previewWidth": 800,
+    "previewHeight": 1100,
+    "mime": "application/pdf",
+    "size": 311927,
+    "sha256": "b4258cbb1e8e5cd655bf069144bfea566bf3f9d290571afc5bcf4bd931e752e8"
+  },
+  {
+    "type": "po",
+    "title": "Purchase Order",
+    "party": "Buyer",
+    "rows": [
+      {
+        "key": "lcRef",
+        "label": "Documentary credit reference",
+        "raw": "LC-2026-0006",
+        "value": "LC-2026-0006",
+        "dataType": "text",
+        "extract": false,
+        "mandatory": true,
+        "mockValue": "LC-2026-0006",
+        "confidence": 98,
+        "uncertain": false,
+        "location": {
+          "page": 1,
+          "box": [
+            0.343153,
+            0.245882,
+            0.137515,
+            0.021419
+          ]
+        }
+      },
+      {
+        "key": "applicant",
+        "label": "Applicant",
+        "raw": "Redcliffe Motion Controls Ltd",
+        "dataType": "text",
+        "extract": true,
+        "mandatory": true,
+        "value": "Redcliffe Motion Controls Ltd",
+        "mockValue": "Redcliffe Motion Controls Ltd",
+        "confidence": 98,
+        "uncertain": false,
+        "location": {
+          "page": 1,
+          "box": [
+            0.345289,
+            0.27915,
+            0.261762,
+            0.025206
+          ]
+        }
+      },
+      {
+        "key": "beneficiary",
+        "label": "Beneficiary",
+        "raw": "Baltmark Mechatronik GmbH",
+        "dataType": "text",
+        "extract": true,
+        "mandatory": true,
+        "value": "Baltmark Mechatronik GmbH",
+        "mockValue": "Baltmark Mechatronik GmbH",
+        "confidence": 98,
+        "uncertain": false,
+        "location": {
+          "page": 1,
+          "box": [
+            0.347424,
+            0.316262,
+            0.259927,
+            0.02515
+          ]
+        }
+      },
+      {
+        "key": "goods",
+        "label": "Goods description",
+        "raw": "Servo Positioning Drive Assemblies",
+        "dataType": "text",
+        "extract": true,
+        "mandatory": true,
+        "value": "Servo Positioning Drive Assemblies",
+        "mockValue": "Servo Positioning Drive Assemblies",
+        "confidence": 98,
+        "uncertain": false,
+        "location": {
+          "page": 1,
+          "box": [
+            0.34956,
+            0.351496,
+            0.31966,
+            0.026971
+          ]
+        }
+      },
+      {
+        "key": "quantity",
+        "label": "Quantity (units)",
+        "raw": "500",
+        "dataType": "number",
+        "extract": true,
+        "mandatory": true,
+        "value": "500",
+        "mockValue": "500",
+        "confidence": 98,
+        "uncertain": false,
+        "location": {
+          "page": 1,
+          "box": [
+            0.351695,
+            0.397174,
+            0.036803,
+            0.018349
+          ]
+        }
+      },
+      {
+        "key": "unitPrice",
+        "label": "Unit price",
+        "raw": "482",
+        "dataType": "money",
+        "extract": true,
+        "mandatory": true,
+        "value": "USD 482.00",
+        "mockValue": "482",
+        "confidence": 98,
+        "uncertain": false,
+        "location": {
+          "page": 1,
+          "box": [
+            0.353831,
+            0.431969,
+            0.110957,
+            0.020609
+          ]
+        }
+      },
+      {
+        "key": "amount",
+        "label": "Order value",
+        "raw": "241000",
+        "dataType": "money",
+        "extract": false,
+        "mandatory": true,
+        "value": "USD 241,000.00",
+        "mockValue": "241000",
+        "confidence": 98,
+        "uncertain": false,
+        "location": {
+          "page": 1,
+          "box": [
+            0.355966,
+            0.467911,
+            0.147507,
+            0.021724
+          ]
+        }
+      },
+      {
+        "key": "incoterms",
+        "label": "Delivery terms",
+        "raw": "CIF Immingham, Incoterms 2020",
+        "dataType": "text",
+        "extract": false,
+        "mandatory": true,
+        "value": "CIF Immingham, Incoterms 2020",
+        "mockValue": "CIF Immingham, Incoterms 2020",
+        "confidence": 98,
+        "uncertain": false,
+        "location": {
+          "page": 1,
+          "box": [
+            0.358102,
+            0.500486,
+            0.294467,
+            0.026203
+          ]
+        }
+      },
+      {
+        "key": "address",
+        "label": "Delivery point",
+        "raw": "63 Dock Street, Immingham, United Kingdom",
+        "dataType": "text",
+        "extract": false,
+        "mandatory": true,
+        "value": "63 Dock Street, Immingham, United Kingdom",
+        "mockValue": "63 Dock Street, Immingham, United Kingdom",
+        "confidence": 98,
+        "uncertain": false,
+        "location": {
+          "page": 1,
+          "box": [
+            0.360237,
+            0.534157,
+            0.405522,
+            0.029588
+          ]
+        }
+      }
+    ],
+    "fixtureId": "06-po",
+    "caseRef": "LC-2026-0006",
+    "caseFolder": "06-complex-ai-error",
+    "filename": "Purchase_Order_Photo.jpg",
+    "issuer": "Redcliffe Motion Controls Ltd",
+    "issuerAddress": "63 Dock Street, Immingham, United Kingdom",
+    "reference": "PO-26-0618",
+    "supplementary": false,
+    "path": "sample-cases/06-complex-ai-error/buyer/Purchase_Order_Photo.jpg",
+    "previewUrl": "/evidence-previews/06-po-2f42f6022ac2ef0d.jpg",
+    "previewWidth": 800,
+    "previewHeight": 1100,
+    "mime": "image/jpeg",
+    "size": 96791,
+    "sha256": "2f42f6022ac2ef0db247bccc20fd76fee744c2e69389017ac20b49f54acc6f1a"
+  }
+]

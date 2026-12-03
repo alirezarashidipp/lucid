@@ -1,0 +1,838 @@
+{
+  "lc": {
+    "name": "Issued Letter of Credit",
+    "party": "Issuing bank",
+    "rows": [
+      {
+        "key": "reference",
+        "label": "Credit reference",
+        "raw": "LC-2026-0142",
+        "dataType": "text",
+        "extract": true,
+        "mandatory": true
+      },
+      {
+        "key": "applicant",
+        "label": "Applicant",
+        "raw": "Alderbrook Industrial Supplies Ltd",
+        "dataType": "text",
+        "extract": true,
+        "mandatory": true
+      },
+      {
+        "key": "beneficiary",
+        "label": "Beneficiary",
+        "raw": "Nordwerk Maschinenbau GmbH",
+        "dataType": "text",
+        "extract": true,
+        "mandatory": true
+      },
+      {
+        "key": "amount",
+        "label": "Credit amount",
+        "raw": "248500",
+        "dataType": "money",
+        "extract": true,
+        "mandatory": true
+      },
+      {
+        "key": "currency",
+        "label": "Currency",
+        "raw": "USD",
+        "dataType": "text",
+        "extract": true,
+        "mandatory": true
+      },
+      {
+        "key": "goods",
+        "label": "Goods description",
+        "raw": "Industrial Hydraulic Pump Assemblies",
+        "dataType": "text",
+        "extract": true,
+        "mandatory": true
+      },
+      {
+        "key": "quantity",
+        "label": "Quantity (units)",
+        "raw": "500",
+        "dataType": "number",
+        "extract": true,
+        "mandatory": true
+      },
+      {
+        "key": "unitPrice",
+        "label": "Unit price",
+        "raw": "497",
+        "dataType": "money",
+        "extract": true,
+        "mandatory": true
+      },
+      {
+        "key": "latestShipment",
+        "label": "Latest shipment date",
+        "raw": "2026-12-05",
+        "dataType": "date",
+        "extract": true,
+        "mandatory": true
+      },
+      {
+        "key": "expiry",
+        "label": "Expiry date",
+        "raw": "2027-01-15",
+        "dataType": "date",
+        "extract": true,
+        "mandatory": true
+      },
+      {
+        "key": "insurancePercent",
+        "label": "Minimum coverage of invoice value",
+        "raw": "110",
+        "dataType": "percentage",
+        "extract": true,
+        "mandatory": true
+      },
+      {
+        "key": "presentationDays",
+        "label": "Presentation period (calendar days after shipment)",
+        "raw": "21",
+        "dataType": "number",
+        "extract": true,
+        "mandatory": true
+      },
+      {
+        "key": "requirements",
+        "label": "Documents required",
+        "raw": "Present signed invoice, clean on board bill of lading, detailed packing list, insurance certificate and certificate of origin.",
+        "dataType": "text",
+        "extract": false,
+        "mandatory": true
+      },
+      {
+        "key": "portLoading",
+        "label": "Port of loading",
+        "raw": "Hamburg, Germany",
+        "dataType": "text",
+        "extract": false,
+        "mandatory": true
+      },
+      {
+        "key": "portDischarge",
+        "label": "Port of discharge",
+        "raw": "Felixstowe, United Kingdom",
+        "dataType": "text",
+        "extract": false,
+        "mandatory": true
+      },
+      {
+        "key": "incoterms",
+        "label": "Delivery terms",
+        "raw": "CIF Felixstowe, Incoterms 2020",
+        "dataType": "text",
+        "extract": false,
+        "mandatory": true
+      },
+      {
+        "key": "partialShipments",
+        "label": "Partial shipments",
+        "raw": "Not allowed",
+        "dataType": "text",
+        "extract": false,
+        "mandatory": true
+      },
+      {
+        "key": "transshipment",
+        "label": "Transshipment",
+        "raw": "Allowed",
+        "dataType": "text",
+        "extract": false,
+        "mandatory": true
+      },
+      {
+        "key": "availability",
+        "label": "Availability",
+        "raw": "By Sight Payment",
+        "dataType": "text",
+        "extract": false,
+        "mandatory": true
+      },
+      {
+        "key": "type",
+        "label": "Instrument",
+        "raw": "Irrevocable Documentary Credit",
+        "dataType": "text",
+        "extract": false,
+        "mandatory": true
+      },
+      {
+        "key": "advisingBank",
+        "label": "Advising bank",
+        "raw": "Hanse Commerce Bank AG",
+        "dataType": "text",
+        "extract": false,
+        "mandatory": true
+      }
+    ]
+  },
+  "invoice": {
+    "name": "Commercial Invoice",
+    "party": "Seller",
+    "rows": [
+      {
+        "key": "lcRef",
+        "label": "Documentary credit reference",
+        "raw": "LC-2026-0142",
+        "dataType": "text",
+        "extract": false,
+        "mandatory": true
+      },
+      {
+        "key": "applicant",
+        "label": "Applicant",
+        "raw": "Alderbrook Industrial Supplies Ltd",
+        "dataType": "text",
+        "extract": true,
+        "mandatory": true
+      },
+      {
+        "key": "beneficiary",
+        "label": "Beneficiary",
+        "raw": "Nordwerk Maschinenbau GmbH",
+        "dataType": "text",
+        "extract": true,
+        "mandatory": true
+      },
+      {
+        "key": "goods",
+        "label": "Goods description",
+        "raw": "Hydraulic pump assemblies for industrial use",
+        "dataType": "text",
+        "extract": true,
+        "mandatory": true
+      },
+      {
+        "key": "quantity",
+        "label": "Quantity (units)",
+        "raw": "500",
+        "dataType": "number",
+        "extract": true,
+        "mandatory": true
+      },
+      {
+        "key": "unitPrice",
+        "label": "Unit price",
+        "raw": "497",
+        "dataType": "money",
+        "extract": true,
+        "mandatory": true
+      },
+      {
+        "key": "currency",
+        "label": "Currency",
+        "raw": "USD",
+        "dataType": "text",
+        "extract": true,
+        "mandatory": true
+      },
+      {
+        "key": "amount",
+        "label": "Invoice amount",
+        "raw": "248500",
+        "dataType": "money",
+        "extract": true,
+        "mandatory": true
+      },
+      {
+        "key": "incoterms",
+        "label": "Delivery terms",
+        "raw": "CIF Felixstowe, Incoterms 2020",
+        "dataType": "text",
+        "extract": false,
+        "mandatory": true
+      },
+      {
+        "key": "contract",
+        "label": "Sales contract",
+        "raw": "NW-AB-2026-118",
+        "dataType": "text",
+        "extract": false,
+        "mandatory": true
+      },
+      {
+        "key": "po",
+        "label": "Purchase order",
+        "raw": "PO-2026-0874",
+        "dataType": "text",
+        "extract": false,
+        "mandatory": true
+      },
+      {
+        "key": "signed",
+        "label": "Authorised signature",
+        "raw": "L. Weber",
+        "dataType": "text",
+        "extract": true,
+        "mandatory": true
+      }
+    ],
+    "expectedProvider": "Seller"
+  },
+  "bl": {
+    "name": "Bill of Lading",
+    "party": "Seller",
+    "rows": [
+      {
+        "key": "lcRef",
+        "label": "Documentary credit reference",
+        "raw": "LC-2026-0142",
+        "dataType": "text",
+        "extract": false,
+        "mandatory": true
+      },
+      {
+        "key": "shipmentDate",
+        "label": "Shipped on board",
+        "raw": "2026-12-03",
+        "dataType": "date",
+        "extract": true,
+        "mandatory": true
+      },
+      {
+        "key": "portLoading",
+        "label": "Port of loading",
+        "raw": "Hamburg, Germany",
+        "dataType": "text",
+        "extract": true,
+        "mandatory": true
+      },
+      {
+        "key": "portDischarge",
+        "label": "Port of discharge",
+        "raw": "Felixstowe, United Kingdom",
+        "dataType": "text",
+        "extract": true,
+        "mandatory": true
+      },
+      {
+        "key": "vessel",
+        "label": "Vessel / voyage",
+        "raw": "MS Elbe Star / 026W",
+        "dataType": "text",
+        "extract": false,
+        "mandatory": true
+      },
+      {
+        "key": "condition",
+        "label": "Transport notation",
+        "raw": "Clean on board",
+        "dataType": "text",
+        "extract": true,
+        "mandatory": true
+      },
+      {
+        "key": "packages",
+        "label": "Packages",
+        "raw": "50 sealed wooden crates",
+        "dataType": "text",
+        "extract": false,
+        "mandatory": true
+      },
+      {
+        "key": "freight",
+        "label": "Freight",
+        "raw": "Prepaid",
+        "dataType": "text",
+        "extract": false,
+        "mandatory": true
+      },
+      {
+        "key": "agent",
+        "label": "Carrier agent",
+        "raw": "Elbe Maritime Lines GmbH",
+        "dataType": "text",
+        "extract": false,
+        "mandatory": true
+      }
+    ],
+    "expectedProvider": "Seller"
+  },
+  "packing": {
+    "name": "Packing List",
+    "party": "Seller",
+    "rows": [
+      {
+        "key": "lcRef",
+        "label": "Documentary credit reference",
+        "raw": "LC-2026-0142",
+        "dataType": "text",
+        "extract": false,
+        "mandatory": true
+      },
+      {
+        "key": "goods",
+        "label": "Goods description",
+        "raw": "Industrial Hydraulic Pump Assemblies",
+        "dataType": "text",
+        "extract": true,
+        "mandatory": true
+      },
+      {
+        "key": "quantity",
+        "label": "Quantity (units)",
+        "raw": "500",
+        "dataType": "number",
+        "extract": true,
+        "mandatory": true
+      },
+      {
+        "key": "cartons",
+        "label": "Packing configuration",
+        "raw": "50 crates × 10 units",
+        "dataType": "text",
+        "extract": false,
+        "mandatory": true
+      },
+      {
+        "key": "weight",
+        "label": "Gross / net weight",
+        "raw": "18,450 kg / 17,500 kg",
+        "dataType": "text",
+        "extract": false,
+        "mandatory": true
+      },
+      {
+        "key": "marks",
+        "label": "Shipping marks",
+        "raw": "AB / FXT / 001–050",
+        "dataType": "text",
+        "extract": false,
+        "mandatory": true
+      },
+      {
+        "key": "contract",
+        "label": "Sales contract",
+        "raw": "NW-AB-2026-118",
+        "dataType": "text",
+        "extract": false,
+        "mandatory": true
+      },
+      {
+        "key": "po",
+        "label": "Purchase order",
+        "raw": "PO-2026-0874",
+        "dataType": "text",
+        "extract": false,
+        "mandatory": true
+      }
+    ],
+    "expectedProvider": "Seller"
+  },
+  "insurance": {
+    "name": "Insurance Certificate",
+    "party": "Seller",
+    "rows": [
+      {
+        "key": "lcRef",
+        "label": "Documentary credit reference",
+        "raw": "LC-2026-0142",
+        "dataType": "text",
+        "extract": false,
+        "mandatory": true
+      },
+      {
+        "key": "coverage",
+        "label": "Insured amount",
+        "raw": "273350",
+        "dataType": "money",
+        "extract": true,
+        "mandatory": true
+      },
+      {
+        "key": "currency",
+        "label": "Currency",
+        "raw": "USD",
+        "dataType": "text",
+        "extract": true,
+        "mandatory": true
+      },
+      {
+        "key": "insured",
+        "label": "Assured party",
+        "raw": "Nordwerk Maschinenbau GmbH",
+        "dataType": "text",
+        "extract": false,
+        "mandatory": true
+      },
+      {
+        "key": "cover",
+        "label": "Transit cover",
+        "raw": "Warehouse to warehouse, Hamburg to Felixstowe",
+        "dataType": "text",
+        "extract": false,
+        "mandatory": true
+      },
+      {
+        "key": "policy",
+        "label": "Policy number",
+        "raw": "HM-TR-6738",
+        "dataType": "text",
+        "extract": false,
+        "mandatory": true
+      },
+      {
+        "key": "inception",
+        "label": "Cover in force from",
+        "raw": "2026-12-01",
+        "dataType": "date",
+        "extract": false,
+        "mandatory": true
+      }
+    ],
+    "expectedProvider": "Seller"
+  },
+  "origin": {
+    "name": "Certificate of Origin",
+    "party": "Seller",
+    "rows": [
+      {
+        "key": "lcRef",
+        "label": "Documentary credit reference",
+        "raw": "LC-2026-0142",
+        "dataType": "text",
+        "extract": false,
+        "mandatory": true
+      },
+      {
+        "key": "country",
+        "label": "Country of origin",
+        "raw": "Germany",
+        "dataType": "text",
+        "extract": true,
+        "mandatory": true
+      },
+      {
+        "key": "goods",
+        "label": "Goods description",
+        "raw": "Industrial Hydraulic Pump Assemblies",
+        "dataType": "text",
+        "extract": true,
+        "mandatory": true
+      },
+      {
+        "key": "producer",
+        "label": "Manufacturer",
+        "raw": "Nordwerk Maschinenbau GmbH",
+        "dataType": "text",
+        "extract": false,
+        "mandatory": true
+      },
+      {
+        "key": "exporter",
+        "label": "Exporter",
+        "raw": "Nordwerk Maschinenbau GmbH",
+        "dataType": "text",
+        "extract": false,
+        "mandatory": true
+      },
+      {
+        "key": "certifier",
+        "label": "Certification office",
+        "raw": "Hanseatic Export Registry",
+        "dataType": "text",
+        "extract": false,
+        "mandatory": true
+      }
+    ],
+    "expectedProvider": "Seller"
+  },
+  "application": {
+    "name": "Bank Application Form",
+    "party": "Buyer",
+    "rows": [
+      {
+        "key": "applicant",
+        "label": "Applicant",
+        "raw": "Alderbrook Industrial Supplies Ltd",
+        "dataType": "text",
+        "extract": true,
+        "mandatory": true
+      },
+      {
+        "key": "beneficiary",
+        "label": "Beneficiary",
+        "raw": "Nordwerk Maschinenbau GmbH",
+        "dataType": "text",
+        "extract": true,
+        "mandatory": true
+      },
+      {
+        "key": "amount",
+        "label": "Requested credit amount",
+        "raw": "248500",
+        "dataType": "money",
+        "extract": true,
+        "mandatory": true
+      },
+      {
+        "key": "currency",
+        "label": "Currency",
+        "raw": "USD",
+        "dataType": "text",
+        "extract": true,
+        "mandatory": true
+      },
+      {
+        "key": "latestShipment",
+        "label": "Requested latest shipment",
+        "raw": "2026-12-05",
+        "dataType": "date",
+        "extract": true,
+        "mandatory": true
+      },
+      {
+        "key": "expiry",
+        "label": "Requested expiry",
+        "raw": "2027-01-15",
+        "dataType": "date",
+        "extract": true,
+        "mandatory": true
+      },
+      {
+        "key": "issuingBank",
+        "label": "Requested issuing bank",
+        "raw": "Albion Trade Bank plc",
+        "dataType": "text",
+        "extract": false,
+        "mandatory": true
+      },
+      {
+        "key": "conditions",
+        "label": "Proposed conditions",
+        "raw": "Present signed invoice, clean on board bill of lading, detailed packing list, insurance certificate and certificate of origin.",
+        "dataType": "text",
+        "extract": false,
+        "mandatory": true
+      }
+    ]
+  },
+  "handwriting": {
+    "name": "Handwritten Trade Instruction",
+    "party": "Seller",
+    "rows": [
+      {
+        "key": "attention",
+        "label": "To",
+        "raw": "Shipping desk, Hamburg",
+        "dataType": "text",
+        "extract": false,
+        "mandatory": true
+      },
+      {
+        "key": "crateMark",
+        "label": "Handwritten crate mark",
+        "raw": "HX–17",
+        "dataType": "text",
+        "extract": true,
+        "mandatory": false
+      },
+      {
+        "key": "message",
+        "label": "Instruction",
+        "raw": "Keep the pump assemblies upright. Match the crate mark to the release instruction.",
+        "dataType": "text",
+        "extract": false,
+        "mandatory": true
+      },
+      {
+        "key": "author",
+        "label": "Signed",
+        "raw": "L. Weber, dispatch",
+        "dataType": "text",
+        "extract": false,
+        "mandatory": true
+      }
+    ],
+    "expectedProvider": "Seller"
+  },
+  "scan": {
+    "name": "Warehouse Receipt",
+    "party": "Buyer",
+    "rows": [
+      {
+        "key": "lcRef",
+        "label": "Documentary credit reference",
+        "raw": "LC-2026-0142",
+        "dataType": "text",
+        "extract": false,
+        "mandatory": true
+      },
+      {
+        "key": "received",
+        "label": "Warehouse intake date",
+        "raw": "2026-12-01",
+        "dataType": "date",
+        "extract": false,
+        "mandatory": true
+      },
+      {
+        "key": "receipt",
+        "label": "Warehouse receipt",
+        "raw": "WH-HAM-651",
+        "dataType": "text",
+        "extract": false,
+        "mandatory": true
+      },
+      {
+        "key": "quantity",
+        "label": "Units received",
+        "raw": "500",
+        "dataType": "text",
+        "extract": false,
+        "mandatory": true
+      },
+      {
+        "key": "condition",
+        "label": "Condition on receipt",
+        "raw": "50 sealed wooden crates, exterior dry",
+        "dataType": "text",
+        "extract": false,
+        "mandatory": true
+      }
+    ]
+  },
+  "po": {
+    "name": "Purchase Order",
+    "party": "Buyer",
+    "rows": [
+      {
+        "key": "applicant",
+        "label": "Applicant",
+        "raw": "Alderbrook Industrial Supplies Ltd",
+        "dataType": "text",
+        "extract": true,
+        "mandatory": true
+      },
+      {
+        "key": "beneficiary",
+        "label": "Beneficiary",
+        "raw": "Nordwerk Maschinenbau GmbH",
+        "dataType": "text",
+        "extract": true,
+        "mandatory": true
+      },
+      {
+        "key": "goods",
+        "label": "Goods description",
+        "raw": "Industrial Hydraulic Pump Assemblies",
+        "dataType": "text",
+        "extract": true,
+        "mandatory": true
+      },
+      {
+        "key": "quantity",
+        "label": "Quantity (units)",
+        "raw": "500",
+        "dataType": "number",
+        "extract": true,
+        "mandatory": true
+      },
+      {
+        "key": "unitPrice",
+        "label": "Unit price",
+        "raw": "497",
+        "dataType": "money",
+        "extract": true,
+        "mandatory": true
+      },
+      {
+        "key": "amount",
+        "label": "Order value",
+        "raw": "248500",
+        "dataType": "money",
+        "extract": false,
+        "mandatory": true
+      },
+      {
+        "key": "incoterms",
+        "label": "Delivery terms",
+        "raw": "CIF Felixstowe, Incoterms 2020",
+        "dataType": "text",
+        "extract": false,
+        "mandatory": true
+      },
+      {
+        "key": "address",
+        "label": "Delivery point",
+        "raw": "Felixstowe, United Kingdom",
+        "dataType": "text",
+        "extract": false,
+        "mandatory": true
+      }
+    ]
+  },
+  "text": {
+    "name": "Purchase Instruction",
+    "party": "Buyer",
+    "rows": [
+      {
+        "key": "from",
+        "label": "From",
+        "raw": "Alderbrook purchasing desk",
+        "dataType": "text",
+        "extract": false,
+        "mandatory": true
+      },
+      {
+        "key": "subject",
+        "label": "Subject",
+        "raw": "Documentary credit instructions for PO-2026-0874",
+        "dataType": "text",
+        "extract": false,
+        "mandatory": true
+      },
+      {
+        "key": "body",
+        "label": "Trade instruction",
+        "raw": "Please arrange a USD 248,500 sight credit in favour of Nordwerk Maschinenbau GmbH for 500 industrial hydraulic pump assemblies, CIF Felixstowe. Latest shipment is 05 December 2026.",
+        "dataType": "text",
+        "extract": false,
+        "mandatory": true
+      },
+      {
+        "key": "contract",
+        "label": "Sales contract",
+        "raw": "NW-AB-2026-118",
+        "dataType": "text",
+        "extract": false,
+        "mandatory": true
+      },
+      {
+        "key": "po",
+        "label": "Purchase order",
+        "raw": "PO-2026-0874",
+        "dataType": "text",
+        "extract": false,
+        "mandatory": true
+      }
+    ]
+  },
+  "amendment": {
+    "name": "LC Amendment",
+    "party": "Issuing bank",
+    "rows": []
+  },
+  "awb": {
+    "name": "Air Waybill",
+    "party": "Carrier",
+    "rows": []
+  },
+  "quality": {
+    "name": "Quality Certificate",
+    "party": "Manufacturer",
+    "rows": []
+  },
+  "inspection": {
+    "name": "Inspection Certificate",
+    "party": "Inspection agency",
+    "rows": []
+  }
+}

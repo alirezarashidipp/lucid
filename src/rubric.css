@@ -1,0 +1,227 @@
+.rubric-panel {
+  margin-top: 20px;
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 7px;
+  overflow: hidden;
+}
+.rubric-head,
+.rubric-kicker,
+.source-link,
+.citation-top,
+.rubric-dialog header {
+  display: flex;
+  align-items: center;
+}
+.rubric-head,
+.citation-top,
+.rubric-dialog header {
+  justify-content: space-between;
+  gap: 14px;
+}
+.rubric-head {
+  padding: 22px 26px 16px;
+}
+.rubric-kicker {
+  gap: 8px;
+  color: var(--link);
+  font-size: 12px;
+  font-weight: 600;
+}
+.rubric-head h2 {
+  font-size: 28px;
+  letter-spacing: -0.05em;
+  margin: 6px 0 4px;
+  font-weight: 620;
+}
+.rubric-head p,
+.no-schedule {
+  font-size: 13px;
+  color: #56605b;
+  line-height: 1.55;
+}
+.basis-badge {
+  font-size: 12px;
+  font-weight: 600;
+  padding: 7px 11px;
+  border: 1px solid #e2d1b6;
+  background: #faf4e9;
+  color: #684a1c;
+  border-radius: 4px;
+}
+.basis-badge.established {
+  border-color: #cbd9e2;
+  background: #f0f5f8;
+  color: #294b62;
+}
+.no-schedule {
+  padding: 9px 26px;
+}
+.rubric-subheading {
+  font-size: 15px;
+  padding: 14px 26px 8px;
+  font-weight: 640;
+}
+.plan-table {
+  width: 100%;
+  border-collapse: collapse;
+  table-layout: fixed;
+  font-size: 13px;
+}
+.plan-table th {
+  text-align: left;
+  font-size: 11px;
+  color: #405a6c;
+  font-weight: 600;
+  background: #edf3f7;
+}
+.plan-table th,
+.plan-table td {
+  padding: 9px 12px;
+  border-bottom: 1px solid #eceeea;
+}
+.plan-table th:first-child,
+.plan-table td:first-child {
+  padding-left: 26px;
+  width: 45%;
+}
+.plan-table th:nth-child(2) {
+  width: 22%;
+}
+.documentary-table th:first-child,
+.documentary-table td:first-child {
+  width: 35%;
+}
+.documentary-table th:nth-child(2),
+.documentary-table th:nth-child(3) {
+  width: 16%;
+}
+.plan-table .source-cell {
+  text-align: center;
+}
+.plan-table td small {
+  display: block;
+  color: var(--muted);
+  font-size: 11px;
+  margin-top: 3px;
+}
+.plan-name,
+.expand-fields,
+.source-link,
+.source-empty {
+  border: 0;
+  background: none;
+  font: inherit;
+}
+.plan-name {
+  text-align: left;
+  padding: 2px 0;
+  font-weight: 600;
+  color: #263e4c;
+}
+.plan-name:hover {
+  text-decoration: underline;
+}
+.expand-fields {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  color: #626c65;
+  padding: 3px 0;
+  font-size: 11px;
+}
+.source-link,
+.source-empty {
+  margin: auto;
+  border-radius: 4px;
+  min-width: 35px;
+  min-height: 27px;
+  justify-content: center;
+  gap: 5px;
+  font-size: 12px;
+  color: #27526b;
+}
+.source-link {
+  color: var(--link);
+  background: var(--wash);
+  border: 1px solid var(--line);
+}
+.source-empty {
+  color: #6a736e;
+}
+.field-row {
+  background: #fafbf9;
+}
+.plan-table .field-row td:first-child {
+  padding-left: 42px;
+}
+.field-row .plan-name {
+  font-weight: 500;
+}
+.rubric-foot {
+  display: block;
+  padding: 14px 26px;
+  border-top: 0;
+  font-weight: 450;
+  font-size: 11px;
+  color: #59635c;
+}
+.rubric-dialog {
+  width: min(680px, 85vw);
+  max-height: 85vh;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 22px;
+  color: var(--ink);
+}
+.rubric-dialog::backdrop {
+  background: #16252286;
+}
+.rubric-dialog header {
+  margin-bottom: 18px;
+}
+.rubric-dialog header small,
+.citation-list small {
+  color: var(--muted);
+  font-size: 12px;
+}
+.rubric-dialog h2 {
+  font-size: 23px;
+  letter-spacing: -0.04em;
+}
+.citation-list article {
+  border-top: 1px solid var(--line);
+  padding: 14px 0;
+}
+.citation-list p,
+.citation-list dl,
+.plan-detail {
+  font-size: 13px;
+  line-height: 1.6;
+}
+.citation-list p {
+  margin: 9px 0;
+}
+.citation-top span {
+  font-size: 11px;
+  color: #4a6359;
+}
+.citation-list dl,
+.plan-detail {
+  display: grid;
+  grid-template-columns: 140px 1fr;
+  gap: 7px 12px;
+}
+.rubric-dialog dt {
+  color: #5a655d;
+}
+.rubric-dialog dd {
+  margin: 0;
+}
+.citation-list a {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 12px;
+  color: #27526b;
+}

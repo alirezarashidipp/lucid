@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f9fa">
+  <title>LUCID | Documentary examination</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="presentation.css">
+  <link rel="stylesheet" href="art.css">
+  <script src="presentation.js" defer></script>
+  <script src="decision.js" defer></script>
+</head>
+<body>
+  <header class="masthead">
+    <a class="brand" href="#cover" aria-label="Capgemini, presentation cover"><img src="assets/capgemini.svg" alt="Capgemini" width="285" height="65"></a>
+    <nav aria-label="Presentation chapters">
+      <a href="#cover">Overview</a><a href="#intake">Intake</a><a href="#engines">Four engines</a><a href="#decision">Decision</a>
+    </nav>
+    <button id="fullscreen" type="button" class="icon-btn" aria-label="Enter full screen" title="Full screen"><span class="corners" aria-hidden="true"></span></button>
+  </header>
+
+  <main>
+    <section class="slide cover" id="cover" data-title="Overview" aria-labelledby="cover-title">
+      <div id="cover-home">
+        <div class="orbit-field" aria-hidden="true">
+          <div class="dial-track track-one"><i></i></div>
+          <div class="dial-track track-two"><i></i></div>
+          <div class="dial-track track-three"><i></i></div>
+          <div class="dial-track track-four"><i></i></div>
+        </div>
+        <div class="cover-inner">
+          <img class="capgemini-mark" src="assets/capgemini-mark.png" width="556" height="512" alt="Capgemini">
+          <h1 tabindex="-1" id="cover-title">LUCID</h1>
+          <p class="product-title">Requirement-Driven Trade Finance Intelligence</p>
+          <p class="expansion"><b>L</b>ocate · <b>U</b>nderstand · <b>C</b>ompare · <b>I</b>nspect · <b>D</b>ecide</p>
+          <p class="overview-message">AI handles the complexity. <strong>Humans make the decisions.</strong></p>
+          <a class="cta" href="#capabilities">Explore LUCID <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+
+      <div id="capabilities" hidden>
+        <div class="map-layout">
+          <div class="map-copy">
+            <a class="overview-link" href="#cover">← &nbsp; Overview</a>
+            <h2 tabindex="-1" id="map-title">From Documents to Decisions</h2>
+            <dl class="cap-summary">
+              <div id="part-expected" class="is-selected"><dt>Expected</dt><dd id="meaning-expected">What should be present?</dd></div>
+              <div id="part-why"><dt>Why?</dt><dd id="meaning-why">Which Global rule, LC term or Bank policy sets the requirement?</dd></div>
+              <div id="part-observed"><dt>Observed</dt><dd id="meaning-observed">What did the examiner find in the submitted documents?</dd></div>
+              <div id="part-where"><dt>Where?</dt><dd id="meaning-where">Which file, page and section contain the evidence?</dd></div>
+              <div id="part-result"><dt>Result</dt><dd id="meaning-result">How does the evidence compare with the requirement?</dd></div>
+              <div id="part-next-action"><dt>Next Action</dt><dd id="meaning-next-action">What should the examiner do next?</dd></div>
+            </dl>
+          </div>
+          <div class="cap-wheel" role="group" aria-label="Six parts of an examination finding">
+            <div class="cap-ring" aria-hidden="true"></div>
+            <div class="cap-spokes" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <div class="cap-signal" aria-hidden="true"></div>
+            <div class="cap-hub" aria-hidden="true"><img class="capgemini-mark" src="assets/capgemini-mark.png" width="556" height="512" alt="Capgemini"><strong>LUCID</strong></div>
+            <button type="button" class="cap-node" data-part="expected" aria-pressed="true" aria-controls="part-expected" aria-describedby="meaning-expected">Expected</button>
+            <button type="button" class="cap-node" data-part="why" aria-pressed="false" aria-controls="part-why" aria-describedby="meaning-why">Why?</button>
+            <button type="button" class="cap-node" data-part="observed" aria-pressed="false" aria-controls="part-observed" aria-describedby="meaning-observed">Observed</button>
+            <button type="button" class="cap-node" data-part="where" aria-pressed="false" aria-controls="part-where" aria-describedby="meaning-where">Where?</button>
+            <button type="button" class="cap-node" data-part="result" aria-pressed="false" aria-controls="part-result" aria-describedby="meaning-result">Result</button>
+            <button type="button" class="cap-node" data-part="next-action" aria-pressed="false" aria-controls="part-next-action" aria-describedby="meaning-next-action">Next Action</button>
+          </div>
+        </div>
+      </div>
+      <button id="motion" class="motion-switch" type="button" aria-label="Pause animation" aria-pressed="false" title="Pause animation"><span aria-hidden="true"></span></button>
+    </section>
+
+    <section class="slide" id="intake" data-title="Intake" aria-labelledby="intake-title" hidden>
+      <div class="sheet">
+        <div class="slide-meta"><p class="kicker"><i></i> Submit everything</p><span class="demo-label">Demo / Synthetic case</span></div>
+        <h2 tabindex="-1" id="intake-title">Start with the documents in hand</h2>
+        <p class="intro">Upload what is available. Add documents as they arrive</p>
+        <div class="supplier-list">
+          <h3>Examples by supplier</h3>
+          <dl class="rows">
+            <div><dt>Buyer</dt><dd>Purchase orders</dd></div>
+            <div><dt>Seller</dt><dd>Invoices, transport documents and certificates</dd></div>
+            <div><dt>Bank</dt><dd>Issued LC and effective amendments</dd></div>
+          </dl>
+          <details class="presenter-notes">
+            <summary>Presenter note</summary>
+            <p>The supplier is the party that provided the file. The issuer is the organisation that created it. For example, a seller can supply a certificate issued by an insurer.</p>
+            <p>Extraction can start with the documents on hand. Requirements that depend on the letter of credit (LC) need the operative credit and any effective amendments.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="slide" id="engines" data-title="Four engines" aria-labelledby="engines-title" hidden>
+      <div class="sheet">
+        <div class="slide-meta"><p class="kicker"><i></i> AI intelligence</p><span class="demo-label">Demo / Synthetic case</span></div>
+        <h2 tabindex="-1" id="engines-title">Four questions guide the review</h2>
+        <dl class="engine-list">
+          <div><dt>What does this case require?</dt><dd>Requirement Intelligence</dd></div>
+          <div><dt>What do the documents say?</dt><dd>Extraction Intelligence</dd></div>
+          <div><dt>What is missing or inconsistent?</dt><dd>Gap &amp; Discrepancy Intelligence</dd></div>
+          <div><dt>Why, and what happens next?</dt><dd>Explainable Intelligence</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="slide decision" id="decision" data-title="Decision" aria-labelledby="decision-title" hidden>
+      <div class="sheet">
+        <p class="kicker"><i></i> Human review</p>
+        <h2 tabindex="-1" id="decision-title">The examiner makes the decision</h2>
+        <div class="decision-stage">
+          <div class="decision-art" aria-hidden="true">
+            <div class="decision-orbit"><i></i></div>
+            <div class="decision-model">
+              <div class="paper-fallback"><i></i><i></i><i></i></div>
+            </div>
+            <svg class="decision-routes" viewBox="0 0 600 100" preserveAspectRatio="none" focusable="false">
+              <defs>
+                <path id="route-hold" pathLength="100" d="M300 4 V14 C300 45 100 32 100 75 V96"/>
+                <path id="route-reject" pathLength="100" d="M300 4 V96"/>
+                <path id="route-accept" pathLength="100" d="M300 4 V14 C300 45 500 32 500 75 V96"/>
+              </defs>
+              <g class="route-base"><use href="#route-hold"/><use href="#route-reject"/><use href="#route-accept"/></g>
+              <g class="route-light"><use href="#route-hold"/><use href="#route-reject"/><use href="#route-accept"/></g>
+            </svg>
+          </div>
+          <ul class="decisions">
+            <li>Hold</li>
+            <li>Reject</li>
+            <li>Accept</li>
+          </ul>
+          <button id="decision-motion" class="motion-switch" type="button" aria-label="Pause animation" aria-pressed="false" title="Pause animation"><span aria-hidden="true"></span></button>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="progress-track" aria-hidden="true"><i id="progress"></i></div>
+    <span class="footer-name">LUCID <i>/</i> Documentary examination</span>
+    <div class="paging"><button id="prev" type="button" aria-label="Previous slide" title="Previous slide">←</button><span id="counter" aria-live="polite">01 / 04</span><button id="next" type="button" aria-label="Next slide" title="Next slide">→</button></div>
+  </footer>
+</body>
+</html>

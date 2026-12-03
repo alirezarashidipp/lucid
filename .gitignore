@@ -1,0 +1,12 @@
+node_modules/
+dist/
+test-results/
+playwright-report/
+output/
+*.log
+.codex-attachments/
+.codex-remote-attachments/
+.playwright-cli/
+.env
+.env.*
+.venv/

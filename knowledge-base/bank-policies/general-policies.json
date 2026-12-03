@@ -1,0 +1,25 @@
+{
+  "version": "1.1",
+  "policies": [
+    {
+      "id": "GEN-INV-CURRENCY-01",
+      "name": "Invoice currency review",
+      "version": "1.0",
+      "scope": "General",
+      "approvalStatus": "Active",
+      "approvedBy": "LUCID demo policy owner",
+      "applicability": "An operative credit has an applicable commercial invoice currency check.",
+      "instruction": "Read the currency on the invoice alongside the currency term in the operative credit. Inspect the source if a currency symbol is ambiguous.",
+      "expectedEvidence": "The stated invoice currency and the currency clause in the issued credit.",
+      "sourceReference": "LUCID sample policy manual · INV-01 §1",
+      "effect": "guidance",
+      "documentType": "invoice",
+      "fieldKey": "currency",
+      "sourceDocument": {
+        "kind": "text",
+        "name": "LUCID sample policy manual · Invoice currency review",
+        "text": "Synthetic General Bank Policy GEN-INV-CURRENCY-01, version 1.0. INV-01 §1. When the operative credit calls for a commercial invoice currency check, read the invoice currency alongside the credit currency. Inspect the source if a currency symbol is ambiguous."
+      }
+    }
+  ]
+}
